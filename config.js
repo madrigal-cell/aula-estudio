@@ -8,9 +8,9 @@ window.SUBJECT_ORDER = ['mat','geo','bio','fyq','tec','ate','ing'];
 // revision:  última vez que se revisó Classroom (aunque no hubiera cambios).
 // La rutina diaria DEBE actualizar 'revision' en cada ejecución y 'contenido' solo si publica algo. Formato ISO con zona (+02:00 verano, +01:00 invierno).
 window.LAST_UPDATE = {
-  contenido: '2026-12-10T16:49:00+01:00',
-  revision:  '2026-12-10T16:49:00+01:00',
-  parcial: 'tablón del Portal 3º de ESO (no cargó); tareas vencidas de noviembre sin guía nueva'
+  contenido: '2026-12-11T15:15:00+01:00',
+  revision:  '2026-12-11T15:15:00+01:00',
+  parcial: 'tareas vencidas de noviembre sin guía nueva'
 };
 (function(){
   function fmt(iso,conHora){

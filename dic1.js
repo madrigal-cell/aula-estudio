@@ -139,12 +139,14 @@ Depende del **peso**, la **talla**, la **edad**, el **sexo** y el **clima**.
  ]}
 );
 
-B.task={id:'btask5', title:`Ejercicios 2. La alimentación (ejercicios 1, 3, 6 y 7)`, due:`Viernes 11 de diciembre, 23:59`, instr:`Resuelve los ejercicios del PDF "EJERCICIOS" (Unidad 03): el 1 (gráficas de cuatro alimentos), el 3 (seis fotos de alimentos), el 6 (tu TMB) y el 7 (tu VCT). Sube fotos o PDF a la tarea "11.12.2026 Ejercicios2. La alimentación." de Classroom.`, steps:[
-  {t:'read', h:`Qué se pide`, body:`La tarea **"Ejercicios2. La alimentación"** vence **mañana, viernes 11 de diciembre, a las 23:59**.
+B.task={id:'btask5', title:`Ejercicios 2 y esquemas. La alimentación (ejercicios 1, 3, 6 y 7)`, due:`Domingo 13 de diciembre, 23:59`, instr:`Resuelve los ejercicios del PDF "EJERCICIOS" (Unidad 03): el 1 (gráficas de cuatro alimentos), el 3 (seis fotos de alimentos), el 6 (tu TMB) y el 7 (tu VCT). Sube fotos o PDF a la tarea "11.12.2026 Ejercicios2. Esquemas. La alimentación." de Classroom. La fecha se ha ampliado al domingo 13 de diciembre.`, steps:[
+  {t:'read', h:`Qué se pide`, body:`La tarea **"Ejercicios2. Esquemas. La alimentación"** vence el **domingo 13 de diciembre, a las 23:59**. La fecha se ha ampliado: antes era el viernes 11.
 
 <div class="levels"><div class="level"><b>1</b><span>Ejercicio **1**: cuatro gráficas. ¿Qué alimento es cada una y de qué grupo?</span></div><div class="level"><b>2</b><span>Ejercicio **3**: seis fotos. Grupo, nutrientes y su función.</span></div><div class="level"><b>3</b><span>Ejercicio **6**: calcula **tu TMB**.</span></div><div class="level"><b>4</b><span>Ejercicio **7**: preguntas sobre **tu VCT**.</span></div></div>
 
-[[warn:La tarea "Ejercicios1" (ejercicios 1 y 3) venció ayer y aparece sin entregar. Son los mismos ejercicios 1 y 3: haz las dos tareas a la vez y súbelas.]]
+[[warn:El título ahora dice también **"Esquemas"**, pero Classroom no explica cuáles. Seguramente es el esquema de la unidad 03. Pregunta a la profesora o a un compañero y súbelo junto a los ejercicios.]]
+
+[[warn:La tarea "Ejercicios1" (ejercicios 1 y 3) venció el miércoles 9 y aparece sin entregar. Son los mismos ejercicios 1 y 3: haz las dos tareas a la vez y súbelas.]]
 [[ok:Antes, haz las lecciones b19 (rueda) y b21 (TMB y VCT).]]`},
   {t:'read', h:`Ejercicio 1: las gráficas`, body:`Para un menú escolar se estudiaron cuatro alimentos: **lentejas, pollo, arroz y cerezas**.
 
@@ -182,7 +184,7 @@ B.task={id:'btask5', title:`Ejercicios 2. La alimentación (ejercicios 1, 3, 6 y
    {why:`g) Kcal extra.`, html:`**Resta**: VCT del apartado f − VCT del apartado d. Ejemplo con Ana: 1969 − 1747 = 222 kcal.`}
   ]},
   {t:'write', h:`Apunta tus cálculos`, q:`Escribe aquí tu TMB y tu VCT paso a paso. Se guarda y lo puedes copiar.`, hint:`Un paréntesis por línea. Redondea al final.`},
-  {t:'read', h:`Antes de entregar`, body:`<div class="levels"><div class="level"><b>✔</b><span>Ejercicio 1: **cuatro alimentos** con su **grupo** y la razón.</span></div><div class="level"><b>✔</b><span>Ejercicio 3: **seis fotos**, cada una con grupo, nutrientes y función.</span></div><div class="level"><b>✔</b><span>Ejercicios 6 y 7: se ven **todas las operaciones**.</span></div><div class="level"><b>✔</b><span>Has subido fotos a **Ejercicios2** (mañana 23:59) y también a **Ejercicios1** (con retraso).</span></div></div>
+  {t:'read', h:`Antes de entregar`, body:`<div class="levels"><div class="level"><b>✔</b><span>Ejercicio 1: **cuatro alimentos** con su **grupo** y la razón.</span></div><div class="level"><b>✔</b><span>Ejercicio 3: **seis fotos**, cada una con grupo, nutrientes y función.</span></div><div class="level"><b>✔</b><span>Ejercicios 6 y 7: se ven **todas las operaciones**.</span></div><div class="level"><b>✔</b><span>Has añadido el **esquema** de la unidad (si es lo que pide la profesora).</span></div><div class="level"><b>✔</b><span>Has subido fotos a **Ejercicios2** (domingo 13, 23:59) y también a **Ejercicios1** (con retraso).</span></div></div>
 
 [[warn:También aparece sin entregar "Actividad del azúcar" (vencía el 4 de diciembre). Pregunta a la profesora si aún se puede subir.]]`}
  ]};
