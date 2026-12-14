@@ -1,10 +1,13 @@
 {
-  "actualizado": "2026-12-11",
-  "recordatorio_rutina": "En CADA ejecución (aunque no haya novedades): subir config.js con window.LAST_UPDATE.revision = hora actual de Madrid (ISO con +02:00 en verano / +01:00 invierno). Si se publica contenido nuevo, actualizar también LAST_UPDATE.contenido. Usar LAST_UPDATE.parcial para listar lo que no se pudo revisar (o quitarlo si se revisó todo). Subir config.js completo. Desde el 2 nov hay un archivo nov2.js (cargado en index.html después de ing.js) que amplía SUBJECTS.ing y SUBJECTS.bio: las lecciones i5, i6, b15 y las tareas itask2 (ampliada) y btask3 están ahí. Desde el 3 nov hay nov3.js (después de nov2.js): lecciones g18-g20 de Geografía y la tarea gtask3 (que arrastra al final los pasos de gtask2). Desde el 4 nov hay nov4.js (después de nov3.js): lecciones b16-b17 y tarea btask4 de Biología (arrastra al final los pasos de btask3) y lección tp1 y tarea ttask2 de Tecnología (arrastra al final los pasos de la tarea anterior). Desde el 9 nov hay nov5.js (después de nov4.js): lecciones g21-g25 de Geografía (Tema 2 definitivo: el Estado, funciones, democracias, laicos/monarquías, organización territorial) y tarea gtask4 (arrastra al final los pasos de gtask3); además antepone un aviso de cambio de fecha a la tarea de ATEDU. Desde el 10 dic hay dic1.js (después de nov5.js): lecciones b18-b21 y tarea btask5 de Biología (Tema 3, sustituye a btask4), lección g26 y tarea gtask5 de Geografía (arrastra al final gtask4), lección tp2 y tarea ttask3 de Tecnología (sustituye a ttask2) y tarea itask3 de Inglés (arrastra al final itask2). 11 dic: btask5 editada en dic1.js (nuevo título con 'Esquemas' y entrega dom 13 dic).",
+  "actualizado": "2026-12-14",
+  "recordatorio_rutina": "En CADA ejecución (aunque no haya novedades): subir config.js con window.LAST_UPDATE.revision = hora actual de Madrid (ISO con +02:00 en verano / +01:00 invierno). Si se publica contenido nuevo, actualizar también LAST_UPDATE.contenido. Usar LAST_UPDATE.parcial para listar lo que no se pudo revisar (o quitarlo si se revisó todo). Subir config.js completo. Desde el 2 nov hay un archivo nov2.js (cargado en index.html después de ing.js) que amplía SUBJECTS.ing y SUBJECTS.bio: las lecciones i5, i6, b15 y las tareas itask2 (ampliada) y btask3 están ahí. Desde el 3 nov hay nov3.js (después de nov2.js): lecciones g18-g20 de Geografía y la tarea gtask3 (que arrastra al final los pasos de gtask2). Desde el 4 nov hay nov4.js (después de nov3.js): lecciones b16-b17 y tarea btask4 de Biología (arrastra al final los pasos de btask3) y lección tp1 y tarea ttask2 de Tecnología (arrastra al final los pasos de la tarea anterior). Desde el 9 nov hay nov5.js (después de nov4.js): lecciones g21-g25 de Geografía (Tema 2 definitivo: el Estado, funciones, democracias, laicos/monarquías, organización territorial) y tarea gtask4 (arrastra al final los pasos de gtask3); además antepone un aviso de cambio de fecha a la tarea de ATEDU. Desde el 10 dic hay dic1.js (después de nov5.js): lecciones b18-b21 y tarea btask5 de Biología (Tema 3, sustituye a btask4), lección g26 y tarea gtask5 de Geografía (arrastra al final gtask4), lección tp2 y tarea ttask3 de Tecnología (sustituye a ttask2) y tarea itask3 de Inglés (arrastra al final itask2). 11 dic: btask5 editada en dic1.js (nuevo título con 'Esquemas' y entrega dom 13 dic). Desde el 14 dic hay dic2.js (después de dic1.js): tarea atask2 de ATEDU (sustituye a atask), tarea itask4 de Inglés (arrastra al final itask3) y aviso de plazo cerrado antepuesto a btask5.",
   "excluidas": {
     "nota": "Matemáticas, Lengua y Física y Química: excluidas. Ya no se publican tareas en Classroom (decisión de Madri, 15/10/2026). El 18/10/2026 Madri pidió retirarlas de la web y no actualizarlas más: mat.js está vacío (stub) y fyq-tec.js solo contiene Tecnología. No se revisan en Classroom, no se crean lecciones para ellas y no se mencionan en resúmenes. Clases ignoradas: ODg1MTAwNzkzOTUy (Matemáticas), ODc3MzE5ODcyNDI5 (3ºESO A. 26/27 = Física y Química) y cualquier clase de Lengua."
   },
   "avisos_recientes": {
+    "14 dic (Inglés)": "Página 115 act. 1 y 2 y página 116 act. 3 (modal verbs). Subir el vídeo de la Photo Description a la tarea 'PHOTO DESCRIPTION'.",
+    "13 dic (ATEDU)": "Quien no haya expuesto debe hacerlo el lunes 14 para pasar al siguiente trabajo.",
+    "14 dic (ByG)": "Ejercicios2 (dom 13 dic) figura sin entregar y ya no acepta trabajos. La Actividad del azúcar (vencida 4 dic) figura modificada el 11 dic, misma fecha de entrega.",
     "11 dic (Portal)": "Libro de lectura obligatoria para la vuelta de Navidad: 'El niño con el pijama de rayas' (John Boyne, Salamandra, ISBN 978-84-9838-079-8). Mercadillo navideño mar 22 dic 14:00-17:00 (puestos por tutoría, 5 € por puesto, sin comida). 9 dic: Punto de Encuentro Emocional en la Casa de la Juventud de Mairena (jueves 17-19 h, cita previa mairenatecuida@gmail.com).",
     "11 dic (ByG)": "La tarea 'Ejercicios2' pasa a llamarse '11.12.2026 Ejercicios2. Esquemas. La alimentación.' (modificada 11 dic 9:39) y la entrega se amplía al dom 13 dic 23:59. Sin instrucciones nuevas.",
     "10 dic (aviso de rutina)": "Entre el 10 nov y el 9 dic no se revisó Classroom (no hay ejecuciones registradas). El 10 dic se puso al día lo pendiente.",
@@ -97,12 +100,12 @@
         "g25",
         "g26"
       ],
-      "nota": "27 oct: creadas g8-g13 (UE) y g14-g17 (vocabulario relieve) en geo-bio2.js; tarea gtask2 sustituye a gtask. Aviso: la diapositiva dice 20 países con euro; Bulgaria entró en 2026 (21). Avisado en g12. 3 nov (16:30): creadas g18 (cómo comentar una noticia), g19 (parlamento/gobierno/jueces) y g20 (términos de las 3 noticias) en nov3.js; tarea gtask3 con las 3 noticias comentadas y guía del vocabulario del jueves; mantiene al final los pasos de gtask2. Las 3 noticias están resueltas como ejemplo para comprobar. 4 y 6 nov: revisado, sin novedades. Examen de Geografía: lun 23 nov (calendario 3ºA del 5 nov). 9 nov (16:55): nueva tarea Actividad 1. Resumen del tema (vie 13 nov 23:59) y PDF Tema 2 definitivo. Creadas g21-g25 y gtask4 en nov5.js, con el resumen resuelto por apartados para comprobar. 10 dic: nueva tarea CREAMOS NUESTRO ESTADO; creadas g26 y gtask5 en dic1.js. La Actividad 1 (13 nov), Tarea 1 Tema 2 y Los Estados del Mundo. Presentación siguen sin figurar como entregadas. 11 dic: revisado, sin novedades."
+      "nota": "27 oct: creadas g8-g13 (UE) y g14-g17 (vocabulario relieve) en geo-bio2.js; tarea gtask2 sustituye a gtask. Aviso: la diapositiva dice 20 países con euro; Bulgaria entró en 2026 (21). Avisado en g12. 3 nov (16:30): creadas g18 (cómo comentar una noticia), g19 (parlamento/gobierno/jueces) y g20 (términos de las 3 noticias) en nov3.js; tarea gtask3 con las 3 noticias comentadas y guía del vocabulario del jueves; mantiene al final los pasos de gtask2. Las 3 noticias están resueltas como ejemplo para comprobar. 4 y 6 nov: revisado, sin novedades. Examen de Geografía: lun 23 nov (calendario 3ºA del 5 nov). 9 nov (16:55): nueva tarea Actividad 1. Resumen del tema (vie 13 nov 23:59) y PDF Tema 2 definitivo. Creadas g21-g25 y gtask4 en nov5.js, con el resumen resuelto por apartados para comprobar. 10 dic: nueva tarea CREAMOS NUESTRO ESTADO; creadas g26 y gtask5 en dic1.js. La Actividad 1 (13 nov), Tarea 1 Tema 2 y Los Estados del Mundo. Presentación siguen sin figurar como entregadas. 11 y 14 dic: revisado, sin novedades."
     },
     "ODI2NDE4MjY0Mjk3": {
       "nombre": "ByG 3ºESO A",
       "id_web": "bio",
-      "archivo": "geo-bio.js + geo-bio2.js + ing.js (b13, b14 al final de ing.js) + nov2.js (b15, btask3) + nov4.js (b16, b17, btask4) + dic1.js (b18-b21, btask5)",
+      "archivo": "geo-bio.js + geo-bio2.js + ing.js (b13, b14 al final de ing.js) + nov2.js (b15, btask3) + nov4.js (b16, b17, btask4) + dic1.js (b18-b21, btask5) + dic2.js (aviso de plazo en btask5)",
       "temas": [
         "01. EL SER HUMANO (células y tejidos)",
         "02. EL SISTEMA INMUNOLÓGICO (empieza el 30 oct: la salud y los factores de riesgo; 4 nov: la enfermedad)",
@@ -124,8 +127,8 @@
       "tareas": [
         {
           "titulo": "11.12.2026 Ejercicios2. Esquemas. La alimentación. (publicada 9 dic; renombrada el 11 dic 9:39, añade 'Esquemas' sin instrucciones; mismo PDF: ej. 1, 3, 6 y 7; 10 puntos)",
-          "entrega": "dom 13 dic, 23:59 (antes vie 11 dic)",
-          "id_web": "btask5 (editada 11 dic)"
+          "entrega": "dom 13 dic, 23:59 (antes vie 11 dic). 14 dic: sin entregar y no se aceptan trabajos",
+          "id_web": "btask5 (aviso de plazo cerrado en dic2.js)"
         },
         {
           "titulo": "9.12.2026 Ejercicios1. La alimentación (ej. 1 y 3) (publicada 4 dic)",
@@ -133,7 +136,7 @@
           "id_web": "btask5 (mencionada)"
         },
         {
-          "titulo": "27.11.2026 ACTIVIDAD DEL AZÚCAR (no leída; modificada 27 nov 9:34)",
+          "titulo": "27.11.2026 ACTIVIDAD DEL AZÚCAR (PDF 'BG3_02_Actividad peligros azúcar', no leído; modificada 11 dic)",
           "entrega": "4 dic, 23:59 (vencida, sin entregar)",
           "id_web": "btask5 (aviso)"
         },
@@ -182,7 +185,7 @@
         "b20",
         "b21"
       ],
-      "nota": "27 oct: creadas b9-b12. 28 oct: creadas b13 y b14. 2 nov (15:00): nuevo tema 02 El sistema inmunológico; tarea del 30 oct sin entregar. Creada b15 y btask3; btask2 se conserva al final. 4 nov (17:15): nueva tarea 'LA ENFERMEDAD' (8:16). Creadas b16 (enfermedad, síntomas/signos, microbios) y b17 (contagio y fases) en nov4.js; btask4 con el esquema y los ejercicios 9, 11, 13 y 14 resueltos para comprobar. 6 nov: sin novedades en Classroom; las tareas del 30 oct y 4 nov aparecen Completadas. Examen de ByG: vie 20 nov (calendario 3ºA del 5 nov). 9 nov: sin novedades (tareas del 30 oct y 4 nov Completadas). 10 dic: puesta al día tras un mes sin revisar. Nuevo tema 03 La alimentación. Creadas b18-b21 y btask5 en dic1.js (ejercicios 1, 3 y 7 resueltos para comprobar; TMB/VCT con ejemplos inventados). 11 dic: Ejercicios2 renombrada con 'Esquemas' y ampliada al dom 13 dic 23:59; btask5 actualizada (título, fecha, aviso de que no hay instrucciones sobre los esquemas y casilla en la lista de comprobación)."
+      "nota": "27 oct: creadas b9-b12. 28 oct: creadas b13 y b14. 2 nov (15:00): nuevo tema 02 El sistema inmunológico; tarea del 30 oct sin entregar. Creada b15 y btask3; btask2 se conserva al final. 4 nov (17:15): nueva tarea 'LA ENFERMEDAD' (8:16). Creadas b16 (enfermedad, síntomas/signos, microbios) y b17 (contagio y fases) en nov4.js; btask4 con el esquema y los ejercicios 9, 11, 13 y 14 resueltos para comprobar. 6 nov: sin novedades en Classroom; las tareas del 30 oct y 4 nov aparecen Completadas. Examen de ByG: vie 20 nov (calendario 3ºA del 5 nov). 9 nov: sin novedades (tareas del 30 oct y 4 nov Completadas). 10 dic: puesta al día tras un mes sin revisar. Nuevo tema 03 La alimentación. Creadas b18-b21 y btask5 en dic1.js (ejercicios 1, 3 y 7 resueltos para comprobar; TMB/VCT con ejemplos inventados). 11 dic: Ejercicios2 renombrada con 'Esquemas' y ampliada al dom 13 dic 23:59; btask5 actualizada (título, fecha, aviso de que no hay instrucciones sobre los esquemas y casilla en la lista de comprobación). 14 dic: plazo de Ejercicios2 cerrado; aviso añadido a btask5."
     },
     "ODg0ODgwNjUzMjM3": {
       "nombre": "TECNOLOGÍA 26/27",
@@ -250,7 +253,7 @@
         "tp1",
         "tp2"
       ],
-      "nota": "27 oct: examen de Tecnología el viernes 30 oct. Lecciones t3-t10 y exámenes tx1, tx2 creados desde el Site (tec2.js). 29 oct: lecciones tv0-tv10 y examen tx3 (tec3.js). 2 nov: el examen del 30 oct ya está entregado. 3 nov: sin novedades. 4 nov (17:15): nueva tarea VIVIENDA. CROQUIS A MANO (entrega vie 20 nov 22:00). Creada la lección tp1 y ttask2 con plan de trabajo y lista de comprobación. No se han leído las imágenes de ejemplo de alumnos. 6 nov: solo el anuncio del 5 nov sobre las notas del test; sin contenido nuevo. 9 nov: sin novedades. 10 dic: nueva tarea Digitalización vivienda (2 dic). Creadas tp2 y ttask3 (sustituye a ttask2; el croquis está Completado). 11 dic: revisado, sin novedades."
+      "nota": "27 oct: examen de Tecnología el viernes 30 oct. Lecciones t3-t10 y exámenes tx1, tx2 creados desde el Site (tec2.js). 29 oct: lecciones tv0-tv10 y examen tx3 (tec3.js). 2 nov: el examen del 30 oct ya está entregado. 3 nov: sin novedades. 4 nov (17:15): nueva tarea VIVIENDA. CROQUIS A MANO (entrega vie 20 nov 22:00). Creada la lección tp1 y ttask2 con plan de trabajo y lista de comprobación. No se han leído las imágenes de ejemplo de alumnos. 6 nov: solo el anuncio del 5 nov sobre las notas del test; sin contenido nuevo. 9 nov: sin novedades. 10 dic: nueva tarea Digitalización vivienda (2 dic). Creadas tp2 y ttask3 (sustituye a ttask2; el croquis está Completado). 11 y 14 dic: revisado, sin novedades."
     },
     "ODg0ODc0MDgwOTQ5": {
       "nombre": "Portal 3º de ESO (tutoría)",
@@ -265,14 +268,15 @@
         "3 dic: fotos de los hermanamientos",
         "9 dic: Punto de Encuentro Emocional (Casa de la Juventud de Mairena, jueves 17-19 h, cita previa)",
         "10 dic: mercadillo navideño mar 22 dic 14:00-17:00 (puestos por tutoría, 5 € por puesto, no se vende comida; apuntarse con el tutor)",
-        "11 dic 11:01: libro de lectura obligatoria para la vuelta de Navidad: 'El niño con el pijama de rayas' (John Boyne, Salamandra, ISBN 978-84-9838-079-8)"
+        "11 dic 11:01: libro de lectura obligatoria para la vuelta de Navidad: 'El niño con el pijama de rayas' (John Boyne, Salamandra, ISBN 978-84-9838-079-8)",
+        "14 dic 14:32: 'exámenes de 3ºB' (imagen; no es de 3ºA)"
       ],
-      "nota": "28 oct: anuncio 'Bases del concurso medioambiental: Mural Por La Sostenibilidad' (PDF, sin leer; no es contenido de estudio). Antes (27 oct): material 'Broders' y tarea 'Talleres de Escritura' (invitación para apuntarse), 'Lectura divulgación científica' (26 oct), 'El hombre que plantaba árboles' (19 oct); calendarios de exámenes en tablón. 29 oct y 2 nov: sin novedades. 3 nov 8:10: segunda sesión del taller de sexualidad. 4 nov: aviso 8:14: jueves 5 nov (3ª y 4ª hora) última sesión de los talleres de sexualidad. 5 nov: delegado publica calendario de exámenes 3ºA (ver avisos_recientes): Inglés vie 13, Mates mar 17, Física mié 18, Biología vie 20, Geografía lun 23, Lengua mié 25; el tutor avisa de que Física no puede ser el 25. 9 nov: 8 nov, 'EXÁMENES 3ºC' (imagen, no es de 3ºA). 10 dic: nuevos materiales de tutoría del 23 y 30 nov (no leídos; no son de estudio). El tablón no cargó. 11 dic: tablón leído (avisos en anuncios_procesados); el resto son mensajes de alumnos sin contenido."
+      "nota": "28 oct: anuncio 'Bases del concurso medioambiental: Mural Por La Sostenibilidad' (PDF, sin leer; no es contenido de estudio). Antes (27 oct): material 'Broders' y tarea 'Talleres de Escritura' (invitación para apuntarse), 'Lectura divulgación científica' (26 oct), 'El hombre que plantaba árboles' (19 oct); calendarios de exámenes en tablón. 29 oct y 2 nov: sin novedades. 3 nov 8:10: segunda sesión del taller de sexualidad. 4 nov: aviso 8:14: jueves 5 nov (3ª y 4ª hora) última sesión de los talleres de sexualidad. 5 nov: delegado publica calendario de exámenes 3ºA (ver avisos_recientes): Inglés vie 13, Mates mar 17, Física mié 18, Biología vie 20, Geografía lun 23, Lengua mié 25; el tutor avisa de que Física no puede ser el 25. 9 nov: 8 nov, 'EXÁMENES 3ºC' (imagen, no es de 3ºA). 10 dic: nuevos materiales de tutoría del 23 y 30 nov (no leídos; no son de estudio). El tablón no cargó. 11 dic: tablón leído (avisos en anuncios_procesados); el resto son mensajes de alumnos sin contenido. 14 dic: sin avisos para 3ºA."
     },
     "ODg0ODg1Mjc3NzU4": {
       "nombre": "3º ESO A ATEDU (26/27)",
       "id_web": "ate",
-      "archivo": "ate.js + nov5.js (aviso de cambio de fecha)",
+      "archivo": "ate.js + nov5.js (aviso de cambio de fecha) + dic2.js (atask2)",
       "temas": [
         "Conociendo Marruecos (1ª eval.)"
       ],
@@ -281,18 +285,24 @@
       ],
       "tareas": [
         {
+          "titulo": "Itinerario Google Maps (14 dic 11:37): individual; marcar Tánger Ville, Asila, Meknés, Fez, Meknés y Merzouga; captura e indicar km (o pintarlo en un mapa)",
+          "entrega": "sin fecha (el texto dice 'hoy')",
+          "id_web": "atask2"
+        },
+        {
           "titulo": "TAREA: Trabajo sobre información Marruecos (documento de Google en grupo)",
           "entrega": "jue 29 oct 23:59",
-          "id_web": "atask"
+          "id_web": "atask (sustituida)"
         },
         {
           "titulo": "Presentación trabajo Marruecos",
           "entrega": "mar 10 nov, 20:00 (Classroom lo muestra como \"Mañana, 20:00\" el 9 nov; modificada el 9 nov 11:41; antes lun 9 nov 9:15)",
-          "id_web": "atask"
+          "id_web": "atask (sustituida)"
         }
       ],
       "anuncios_procesados": [
-        "26 oct: traer los iPads cargados"
+        "26 oct: traer los iPads cargados",
+        "13 dic: quien no haya expuesto debe hacerlo el lunes 14"
       ],
       "lecciones": [
         "a1",
@@ -300,12 +310,12 @@
         "a3",
         "a4"
       ],
-      "nota": "27 oct: asignatura creada (ate.js). 29 oct: la tarea del trabajo Marruecos figura Completada. 2 nov: sin novedades; en la portada aparece 'Presentación trabajo Marruecos' con fecha lun 9 nov 9:15. 3, 4 y 6 nov: sin novedades. 9 nov: la tarea 'Presentación trabajo Marruecos' vence ahora mar 10 nov 20:00; aviso añadido en atask (nov5.js). 10 dic: sin novedades; las dos tareas figuran Completadas. 11 dic: sin novedades."
+      "nota": "27 oct: asignatura creada (ate.js). 29 oct: la tarea del trabajo Marruecos figura Completada. 2 nov: sin novedades; en la portada aparece 'Presentación trabajo Marruecos' con fecha lun 9 nov 9:15. 3, 4 y 6 nov: sin novedades. 9 nov: la tarea 'Presentación trabajo Marruecos' vence ahora mar 10 nov 20:00; aviso añadido en atask (nov5.js). 10 dic: sin novedades; las dos tareas figuran Completadas. 11 dic: sin novedades. 14 dic: nueva tarea Itinerario Google Maps; creada atask2."
     },
     "ODg5MDcwNDQ1NTUw": {
       "nombre": "3A. ENGLISH",
       "id_web": "ing",
-      "archivo": "ing.js + nov2.js (i5, i6 y ampliación de itask2) + dic1.js (itask3)",
+      "archivo": "ing.js + nov2.js (i5, i6 y ampliación de itask2) + dic1.js (itask3) + dic2.js (itask4)",
       "temas": [
         "Unit 1 writing",
         "Unit 2 vocab: Skills and abilities",
@@ -316,9 +326,15 @@
       "anuncios_procesados": [
         "23 oct: MODEL WRITING narrative essay (WRITING UNIT1.pdf); 5 oct: repasar vocabulario",
         "12 nov: soluciones actividades práctica examen Unit 2 (USB-0616.pdf, USB-0617.pdf, no leídos)",
-        "30 nov: empezar Unit 3 (esquema, vocab pg 45, actividades pg 37: 1, 2, 4, 5)"
+        "30 nov: empezar Unit 3 (esquema, vocab pg 45, actividades pg 37: 1, 2, 4, 5)",
+        "14 dic 9:16: modal verbs pg 115 act. 1 y 2, pg 116 act. 3; subir el vídeo de la Photo Description"
       ],
       "tareas": [
+        {
+          "titulo": "PHOTO DESCRIPTION (14 dic 9:17): subir el vídeo; + modal verbs pg 115-116 (tablón, material del libro)",
+          "entrega": "sin fecha",
+          "id_web": "itask4 (incluye al final itask3)"
+        },
         {
           "titulo": "READING TASK. 9th of December (5 puntos): pg 38 leer y traducir, act. 1-3 y 4-5, subir fotos (sin material en Classroom: es del libro)",
           "entrega": "sin fecha",
@@ -358,7 +374,7 @@
         "i5",
         "i6"
       ],
-      "nota": "27 oct: asignatura creada. 28 oct: i3. 29 oct: i4. 2 nov: creadas i5 e i6; itask2 ampliada con la solución guiada de las dos capturas del 30 oct. 3, 4 y 6 nov: sin novedades. Examen de Inglés: vie 13 nov (calendario 3ºA del 5 nov). 9 nov: sin novedades. 10 dic: Unit 3 Staying healthy. Creada itask3 (sin lecciones: el material es del libro, no está en Classroom). 11 dic: sin novedades.",
+      "nota": "27 oct: asignatura creada. 28 oct: i3. 29 oct: i4. 2 nov: creadas i5 e i6; itask2 ampliada con la solución guiada de las dos capturas del 30 oct. 3, 4 y 6 nov: sin novedades. Examen de Inglés: vie 13 nov (calendario 3ºA del 5 nov). 9 nov: sin novedades. 10 dic: Unit 3 Staying healthy. Creada itask3 (sin lecciones: el material es del libro, no está en Classroom). 11 dic: sin novedades. 14 dic: creada itask4.",
       "materiales": [
         "30 oct: UNIT 2. PRESENT PERFECT 2 (2 capturas macmillaneducation.com, sin fecha)",
         "29 oct 9:22: UNIT2. PRESENT PERFECT 1. (present_perfect_form_positive.pdf: 20 frases afirmativas, en el cuaderno, sin fecha)"
@@ -367,17 +383,17 @@
     "MzM2MzkyMzgzNjFa": {
       "nombre": "Plástica 3º de ESO",
       "id_web": null,
-      "nota": "28 oct: sin novedades. Solo 22 oct: formulario de mejoras del colegio; el resto son publicaciones antiguas (2021-2025). Sin contenido de estudio. 3, 4 y 6 nov: revisado, sin novedades. 9 nov: revisado, sin novedades. 10 dic: sin novedades. 11 dic: solo mensajes de alumnos (17 y 25 nov); sin novedades."
+      "nota": "28 oct: sin novedades. Solo 22 oct: formulario de mejoras del colegio; el resto son publicaciones antiguas (2021-2025). Sin contenido de estudio. 3, 4 y 6 nov: revisado, sin novedades. 9 nov: revisado, sin novedades. 10 dic: sin novedades. 11 dic: solo mensajes de alumnos (17 y 25 nov); sin novedades. 14 dic: sin novedades."
     },
     "ODg0OTAxODUzNjU4": {
       "nombre": "C. FLAMENCO 3ºESO",
       "id_web": null,
-      "nota": "Materiales de audio/práctica (Unidad 1 folclore, bulerías, Zorongo, Volando voy, Vals Shostakovich); tarea 'Palmeo por bulerías' sin instrucciones ni fecha. Sin lecciones creadas. 6 nov: 'Volando voy' modificado el 5 nov (audio/práctica, sin contenido de estudio). Sin novedades relevantes. 9 nov: revisado, sin novedades. 10 dic: 'Volando voy' modificado el 16 nov; sin contenido de estudio. 11 dic: sin novedades."
+      "nota": "Materiales de audio/práctica (Unidad 1 folclore, bulerías, Zorongo, Volando voy, Vals Shostakovich); tarea 'Palmeo por bulerías' sin instrucciones ni fecha. Sin lecciones creadas. 6 nov: 'Volando voy' modificado el 5 nov (audio/práctica, sin contenido de estudio). Sin novedades relevantes. 9 nov: revisado, sin novedades. 10 dic: 'Volando voy' modificado el 16 nov; sin contenido de estudio. 11 y 14 dic: sin novedades."
     },
     "ODc4MDQ5MzE2OTg4": {
       "nombre": "E.F. 3ºA",
       "id_web": null,
-      "nota": "Examen de baloncesto (formulario de Google) publicado el 27 oct. Sin lecciones. 3, 4 y 6 nov: revisado, sin novedades. 9 nov: revisado, sin novedades. 10 dic: Trabajo de clase vacío; sin novedades. 11 dic: sin novedades."
+      "nota": "Examen de baloncesto (formulario de Google) publicado el 27 oct. Sin lecciones. 3, 4 y 6 nov: revisado, sin novedades. 9 nov: revisado, sin novedades. 10 dic: Trabajo de clase vacío; sin novedades. 11 y 14 dic: sin novedades."
     }
   }
 }
