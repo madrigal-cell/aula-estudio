@@ -200,3 +200,34 @@ T.task.steps.unshift({t:'read', h:`Ya hay fechas`, body:`Planning del 2º trimes
 <div class="tblwrap"><table class="tbl"><tr><th>Cuándo</th><th>Qué</th></tr><tr><td>13 ene a 3 feb</td><td>Energías y consumo</td></tr><tr><td>5 y 10 feb</td><td>Comprar, tirar, comprar</td></tr><tr><td>**vie 12 feb**</td><td>**Test del 2º trimestre**</td></tr><tr><td>17 feb a 5 mar</td><td>Proyecto vivienda 3D</td></tr><tr><td>**vie 5 mar**</td><td>**Entrega de la vivienda**</td></tr></table></div>`});
 }
 })();
+
+/* ===== Ampliación 17 dic (tarde): Inglés (párrafo "How do you stay healthy?") ===== */
+(function(){
+var I=SUBJECTS.ing;
+if(!I)return;
+var prevI=(I.task&&I.task.steps)||[];
+I.task={id:'itask5', title:`Párrafo "How do you stay healthy?" con phrasal verbs`, due:`Sin fecha en Classroom (publicado el 17 de diciembre)`, instr:`Escribe un párrafo de 3 o 4 líneas que responda a "How do you stay healthy?". Usa phrasal verbs. Para coger ideas, mira la actividad 2 de la página 40.`, steps:[
+  {t:'read', h:`Qué se pide (17 de diciembre)`, body:`<div class="levels"><div class="level"><b>1</b><span>Responde: **How do you stay healthy?**</span></div><div class="level"><b>2</b><span>Escribe **3 o 4 líneas**.</span></div><div class="level"><b>3</b><span>Usa **phrasal verbs**.</span></div></div>
+
+[[ok:Coge ideas de la actividad 2 de la página 40.]]`},
+  {t:'read', h:`Phrasal verb: dos piezas`, body:`**work** es trabajar.
+
+Añade **out**: **work out** es hacer ejercicio.
+
+[[idea:Verbo + palabra pequeña = significado nuevo.]]`},
+  {t:'read', h:`Cuatro para hablar de salud`, body:`<div class="tblwrap"><table class="tbl"><tr><th>Phrasal verb</th><th>Significa</th></tr><tr><td>**work out**</td><td>hacer ejercicio</td></tr><tr><td>**warm up**</td><td>calentar</td></tr><tr><td>**cut down on**</td><td>tomar o hacer menos</td></tr><tr><td>**give up**</td><td>dejar de</td></tr></table></div>
+
+[[warn:Son ejemplos. Primero usa los de tu libro.]]
+
+${say(`Dilo en voz alta: work out, warm up, cut down on.`)}`},
+  {t:'quiz', q:`I cut down on sweets. ¿Qué significa?`, opts:[`Como menos dulces`,`Compro más dulces`], a:0, why:`Cut down on es reducir: menos cantidad.`},
+  {t:'input', q:`Completa: I work ___ twice a week. (Hago ejercicio.)`, a:`out`, hint:`Mira la tabla: hacer ejercicio.`, why:`Hacer ejercicio es work out.`},
+  {t:'example', h:`Ejemplo: un párrafo`, intro:`Es de una persona inventada. Destapa frase a frase.`, steps:[
+    {why:`Empieza con la pregunta convertida en respuesta.`, html:`To stay healthy, I work out twice a week.`},
+    {why:`Añade qué haces antes.`, html:`I always warm up first.`},
+    {why:`Añade algo de comida.`, html:`I try to cut down on sweets.`}
+  ]},
+  {t:'write', h:`Ahora tú: tu párrafo`, q:`¿Cómo te cuidas tú? Escribe 3 o 4 líneas.`, hint:`To stay healthy, I… / I work out… / I try to cut down on… / I also…`},
+  {t:'read', h:`Antes de entregar`, body:`<div class="levels"><div class="level"><b>✔</b><span>Tiene **3 o 4 líneas**.</span></div><div class="level"><b>✔</b><span>Hay **phrasal verbs**. Subráyalos.</span></div><div class="level"><b>✔</b><span>Cada frase empieza con **mayúscula**.</span></div></div>`}
+ ].concat(prevI.length?[{t:'read', h:`Sigue pendiente: vídeo y modal verbs`, body:`Debajo tienes la guía del **14 de diciembre**: Photo description y modal verbs.`}].concat(prevI):[])};
+})();

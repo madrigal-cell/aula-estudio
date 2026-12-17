@@ -8,6 +8,7 @@
   "16 dic (Tecnología)": "Planning 2º trimestre: test vie 12 feb 2027; entrega digitalización vivienda vie 5 mar 2027.",
   "16 dic (ByG)": "Ejercicios3 (vencía 16 dic 23:59) sin entregar. Presentación Unidad 03 ampliada a 22 págs.",
   "16 dic (Portal)": "El tutor recuerda que no se hagan ni publiquen fotos en clase.",
+  "17 dic (Inglés)": "Párrafo de 3-4 líneas 'How do you stay healthy?' con phrasal verbs (act. 2, pg 40). Sin fecha.",
   "14 dic (Inglés)": "Pg 115 act. 1-2 y pg 116 act. 3; subir vídeo a PHOTO DESCRIPTION.",
   "11 dic (Portal)": "Lectura obligatoria para la vuelta de Navidad: 'El niño con el pijama de rayas' (Salamandra, ISBN 978-84-9838-079-8). Mercadillo navideño mar 22 dic 14:00-17:00."
  },
@@ -75,14 +76,15 @@
    "nombre": "3A. ENGLISH", "id_web": "ing", "archivo": "ing.js, nov2.js, dic1.js, dic2.js",
    "temas": ["Unit 1 writing", "Unit 2 vocab y present perfect", "Unit 3. Staying healthy"],
    "materiales": ["UNIT2. PRESENT PERFECT 1 (29 oct)", "UNIT 2. PRESENT PERFECT 2 (30 oct)"],
-   "anuncios_procesados": ["5 oct", "23 oct", "12 nov", "30 nov", "14 dic"],
+   "anuncios_procesados": ["5 oct", "23 oct", "12 nov", "30 nov", "14 dic", "17 dic párrafo stay healthy"],
    "tareas": [
+    {"titulo": "Párrafo How do you stay healthy? (anuncio 17 dic 14:39)", "entrega": "sin fecha", "id_web": "itask5"},
     {"titulo": "PHOTO DESCRIPTION y modal verbs", "entrega": "sin fecha", "id_web": "itask4"},
     {"titulo": "READING TASK 9 dic", "entrega": "sin fecha", "id_web": "itask3"},
     {"titulo": "INTERVIEW: writing & speaking (25 nov)", "entrega": "sin fecha", "id_web": "itask3"},
     {"titulo": "Present perfect 1 y 2, Vocab 1, writing narrativo", "entrega": "sin fecha", "id_web": "itask2"}
    ],
-   "lecciones": ["i1","i2","i3","i4","i5","i6"], "nota": "17 dic: sin novedades."
+   "lecciones": ["i1","i2","i3","i4","i5","i6"], "nota": "17 dic tarde: añadida itask5 (dic2.js), que incluye itask4."
   },
   "MzM2MzkyMzgzNjFa": {"nombre": "Plástica 3º de ESO", "id_web": null, "nota": "Sin contenido de estudio (formulario 22 oct, publicaciones antiguas y mensajes de alumnos). 17 dic: sin novedades."},
   "ODg0OTAxODUzNjU4": {"nombre": "C. FLAMENCO 3ºESO", "id_web": null, "nota": "Materiales de audio/práctica y tarea 'Palmeo por bulerías' sin instrucciones ni fecha. 17 dic: sin novedades."},
