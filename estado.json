@@ -1,10 +1,12 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-21",
  "recordatorio_rutina": "En CADA ejecución: subir config.js completo con window.LAST_UPDATE.revision = hora de Madrid (ISO +01:00 invierno / +02:00 verano); si se publica contenido, actualizar 'contenido'; 'parcial' lista lo no revisado. Archivos en orden de carga tras ing.js: nov2, nov3, nov4, nov5, dic1, dic2 (dic2.js incluye las ampliaciones del 14 y del 17 dic). El detalle histórico anterior al 17 dic está en el historial de git de este archivo.",
  "excluidas": {
   "nota": "Matemáticas, Lengua y Física y Química: excluidas. El 18/10/2026 Madri pidió retirarlas de la web y no actualizarlas más: mat.js está vacío y fyq-tec.js solo contiene Tecnología. No se revisan, no se crean lecciones y no se mencionan. Clases ignoradas: ODg1MTAwNzkzOTUy (Matemáticas), ODc3MzE5ODcyNDI5 (Física y Química) y cualquier clase de Lengua."
  },
  "avisos_recientes": {
+  "21 dic (Flamenco)": "Anuncio del 20 dic: ensayo general lun 21 dic 11:00-12:00 (llevar instrumento); CONCIERTO DE NAVIDAD mar 22 dic 11:30 en el polideportivo (vaqueros y blanco arriba, toque rojo/navideño opcional).",
+  "21 dic (Portal)": "Mercadillo de Marruecos: en enero habrá semana de recogida de productos de higiene, ropa infantil, material escolar y deportivo. Tutoría hoy en la biblioteca.",
   "16 dic (Tecnología)": "Planning 2º trimestre: test vie 12 feb 2027; entrega digitalización vivienda vie 5 mar 2027.",
   "16 dic (ByG)": "Ejercicios3 (vencía 16 dic 23:59) sin entregar. Presentación Unidad 03 ampliada a 22 págs.",
   "16 dic (Portal)": "El tutor recuerda que no se hagan ni publiquen fotos en clase.",
@@ -26,7 +28,7 @@
    ],
    "anuncios_procesados": ["9 oct", "17 oct", "3 nov", "9 nov", "10 nov", "16 nov"],
    "lecciones": ["g1","g2","g3","g4","g5","g6","g7","g8","g9","g10","g11","g12","g13","g14","g15","g16","g17","g18","g19","g20","g21","g22","g23","g24","g25","g26"],
-   "nota": "17 dic: sin novedades."
+   "nota": "21 dic: sin novedades."
   },
   "ODI2NDE4MjY0Mjk3": {
    "nombre": "ByG 3ºESO A", "id_web": "bio", "archivo": "geo-bio.js, geo-bio2.js, ing.js (b13, b14), nov2.js, nov4.js, dic1.js, dic2.js (b22-b24, btask6)",
@@ -42,7 +44,8 @@
    ],
    "tareas_vistas_sin_fecha": ["23.09 organización del ser humano", "07.10 célula procariota", "07.10 biomoléculas", "14.10 célula animal y vegetal", "21.10 esquemas Unidad 1", "28.10 nivel tisular", "30.10 salud", "04.11 enfermedad"],
    "anuncios_procesados": ["10 nov", "13 nov"],
-   "lecciones": ["b1","b2","b3","b4","b5","b6","b7","b8","b9","b10","b11","b12","b13","b14","b15","b16","b17","b18","b19","b20","b21","b22","b23","b24"]
+   "lecciones": ["b1","b2","b3","b4","b5","b6","b7","b8","b9","b10","b11","b12","b13","b14","b15","b16","b17","b18","b19","b20","b21","b22","b23","b24"],
+   "nota": "21 dic: sin cambios (Ejercicios2 y Ejercicios3 siguen sin entregar; modificadas el 18 dic sin material nuevo visible)."
   },
   "ODg0ODgwNjUzMjM3": {
    "nombre": "TECNOLOGÍA 26/27", "id_web": "tec", "archivo": "fyq-tec.js, tec2.js, tec3.js, nov4.js, dic1.js, dic2.js (planning en ttask3)",
@@ -54,12 +57,13 @@
     {"titulo": "Vivienda. Croquis a mano (Completada)", "entrega": "20 nov", "id_web": "ttask2"},
     {"titulo": "Examen La cuestión energética I (Completada)", "entrega": "30 oct", "id_web": null}
    ],
-   "lecciones": ["t1","t2","t3","t4","t5","t6","t7","t8","t9","t10","tx1","tx2","tv0","tv1","tv2","tv3","tv4","tv5","tv6","tv7","tv8","tv9","tv10","tx3","tp1","tp2"]
+   "lecciones": ["t1","t2","t3","t4","t5","t6","t7","t8","t9","t10","tx1","tx2","tv0","tv1","tv2","tv3","tv4","tv5","tv6","tv7","tv8","tv9","tv10","tx3","tp1","tp2"],
+   "nota": "21 dic: sin novedades."
   },
   "ODg0ODc0MDgwOTQ5": {
    "nombre": "Portal 3º de ESO (tutoría)", "id_web": null,
    "materiales": ["Normas de convivencia", "Horarios de tutoría", "Broders", "Lectura divulgación científica", "El hombre que plantaba árboles", "El cuidado de las personas (23 nov)", "Texto 30 nov", "Talleres de escritura"],
-   "anuncios_procesados": ["3 dic", "9 dic", "10 dic mercadillo", "11 dic libro", "14 dic exámenes 3ºB (no es de 3ºA)", "16 dic fotos en clase"],
+   "anuncios_procesados": ["3 dic", "9 dic", "10 dic mercadillo", "11 dic libro", "14 dic exámenes 3ºB (no es de 3ºA)", "16 dic fotos en clase", "21 dic mercadillo Marruecos / tutoría biblioteca (exámenes 3C no es de 3ºA)"],
    "nota": "El resto son mensajes de alumnos sin contenido."
   },
   "ODg0ODg1Mjc3NzU4": {
@@ -70,7 +74,7 @@
     {"titulo": "Trabajo información Marruecos (Completada)", "entrega": "29 oct", "id_web": "atask"},
     {"titulo": "Presentación trabajo Marruecos (Completada)", "entrega": "10 nov", "id_web": "atask"}
    ],
-   "anuncios_procesados": ["21 sept", "26 oct", "13 dic"], "lecciones": ["a1","a2","a3","a4"], "nota": "17 dic: sin novedades."
+   "anuncios_procesados": ["21 sept", "26 oct", "13 dic"], "lecciones": ["a1","a2","a3","a4"], "nota": "21 dic: sin novedades."
   },
   "ODg5MDcwNDQ1NTUw": {
    "nombre": "3A. ENGLISH", "id_web": "ing", "archivo": "ing.js, nov2.js, dic1.js, dic2.js",
@@ -84,10 +88,10 @@
     {"titulo": "INTERVIEW: writing & speaking (25 nov)", "entrega": "sin fecha", "id_web": "itask3"},
     {"titulo": "Present perfect 1 y 2, Vocab 1, writing narrativo", "entrega": "sin fecha", "id_web": "itask2"}
    ],
-   "lecciones": ["i1","i2","i3","i4","i5","i6"], "nota": "17 dic tarde: añadida itask5 (dic2.js), que incluye itask4."
+   "lecciones": ["i1","i2","i3","i4","i5","i6"], "nota": "21 dic: sin novedades (último anuncio 17 dic)."
   },
-  "MzM2MzkyMzgzNjFa": {"nombre": "Plástica 3º de ESO", "id_web": null, "nota": "Sin contenido de estudio (formulario 22 oct, publicaciones antiguas y mensajes de alumnos). 17 dic: sin novedades."},
-  "ODg0OTAxODUzNjU4": {"nombre": "C. FLAMENCO 3ºESO", "id_web": null, "nota": "Materiales de audio/práctica y tarea 'Palmeo por bulerías' sin instrucciones ni fecha. 17 dic: sin novedades."},
-  "ODc4MDQ5MzE2OTg4": {"nombre": "E.F. 3ºA", "id_web": null, "nota": "Examen de baloncesto (formulario, 27 oct). 17 dic: sin novedades."}
+  "MzM2MzkyMzgzNjFa": {"nombre": "Plástica 3º de ESO", "id_web": null, "nota": "Sin contenido de estudio (formulario 22 oct, publicaciones antiguas y mensajes de alumnos). 21 dic: sin novedades."},
+  "ODg0OTAxODUzNjU4": {"nombre": "C. FLAMENCO 3ºESO", "id_web": null, "nota": "Materiales de audio/práctica y tarea 'Palmeo por bulerías' sin instrucciones ni fecha. 21 dic: aviso concierto de Navidad (ensayo general lun 21, concierto mar 22 dic 11:30); sin contenido de estudio."},
+  "ODc4MDQ5MzE2OTg4": {"nombre": "E.F. 3ºA", "id_web": null, "nota": "Examen de baloncesto (formulario, 27 oct). 21 dic: sin novedades."}
  }
 }
