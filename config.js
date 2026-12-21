@@ -9,7 +9,7 @@ window.SUBJECT_ORDER = ['mat','geo','bio','fyq','tec','ate','ing'];
 // La rutina diaria DEBE actualizar 'revision' en cada ejecución y 'contenido' solo si publica algo. Formato ISO con zona (+02:00 verano, +01:00 invierno).
 window.LAST_UPDATE = {
   contenido: '2026-12-17T15:10:00+01:00',
-  revision:  '2026-12-17T15:10:00+01:00',
+  revision:  '2026-12-21T15:57:00+01:00',
   parcial: 'tareas vencidas de noviembre sin guía nueva'
 };
 (function(){
